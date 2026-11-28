@@ -1,57 +1,57 @@
 {
- "at": "2026-11-28T06:54Z",
- "followers": 15,
+ "at": "2026-11-28T17:42Z",
+ "followers": 16,
  "posts": {
   "2026-12-01-buvaie-dvotavr": {
    "likes": 2,
    "comments": 0,
    "posted": "2026-11-27T20:16",
-   "reach": 113,
+   "reach": 116,
    "saves": 0,
    "shares": 0,
-   "views": 129,
+   "views": 136,
    "total_interactions": 2,
-   "watch_ms": 3764
+   "watch_ms": 4230
   },
   "2026-11-27-chorna-piatnytsia": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-27T07:01",
-   "reach": 4,
+   "reach": 5,
    "saves": 0,
    "shares": 0,
-   "views": 10,
+   "views": 13,
    "total_interactions": 0
   },
   "2026-12-01-metal-02": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-26T08:35",
-   "reach": 6,
+   "reach": 7,
    "saves": 0,
    "shares": 0,
-   "views": 29,
+   "views": 32,
    "total_interactions": 0
   },
   "2026-11-24-buvaie-lift": {
    "likes": 6,
    "comments": 0,
    "posted": "2026-11-24T07:02",
-   "reach": 129,
+   "reach": 130,
    "saves": 0,
    "shares": 2,
-   "views": 168,
+   "views": 169,
    "total_interactions": 11,
-   "watch_ms": 5894
+   "watch_ms": 5889
   },
   "2026-11-19-mozhna-01": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-21T10:57",
-   "reach": 14,
+   "reach": 16,
    "saves": 0,
    "shares": 0,
-   "views": 45,
+   "views": 51,
    "total_interactions": 0
   },
   "zakriplenyi-03": {
@@ -61,27 +61,27 @@
    "reach": 12,
    "saves": 0,
    "shares": 0,
-   "views": 42,
+   "views": 43,
    "total_interactions": 0
   },
   "2026-11-10-metal-01": {
    "likes": 0,
    "comments": 2,
    "posted": "2026-11-19T17:35",
-   "reach": 14,
+   "reach": 16,
    "saves": 0,
    "shares": 0,
-   "views": 51,
+   "views": 57,
    "total_interactions": 2
   },
   "2026-11-09-znaiomstvo-kilometry": {
    "likes": 2,
    "comments": 0,
    "posted": "2026-11-18T15:33",
-   "reach": 15,
+   "reach": 17,
    "saves": 0,
    "shares": 0,
-   "views": 59,
+   "views": 65,
    "total_interactions": 2
   }
  },
@@ -279,22 +279,18 @@
     "tiktok": 0,
     "youtube": 2
    },
+   "profile_links_taps": 0,
+   "profile_views": 5,
+   "reach": 580,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 2,
    "site_tel": 0,
-   "reach": 561,
-   "profile_views": 5,
-   "website_clicks": 0,
-   "profile_links_taps": 0,
-   "total_interactions": 4
+   "total_interactions": 4,
+   "website_clicks": 0
   },
   "2026-11-28": {
-   "followers": 15,
-   "site_sessions": 0,
-   "site_tel": 0,
-   "site_calls": 0,
-   "site_leads": 0,
+   "followers": 16,
    "nets": {
     "instagram": 0,
     "facebook": 0,
@@ -302,7 +298,16 @@
     "linkedin": 0,
     "tiktok": 0,
     "youtube": 0
-   }
+   },
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "reach": 187,
+   "profile_views": 10,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 1
   }
  }
 }

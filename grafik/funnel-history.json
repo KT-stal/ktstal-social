@@ -176,7 +176,7 @@
   },
   "profile_links_taps": 0,
   "profile_views": 5,
-  "reach": 561,
+  "reach": 580,
   "site_calls": 0,
   "site_leads": 0,
   "site_sessions": 2,
@@ -185,7 +185,7 @@
   "website_clicks": 0
  },
  "2026-11-28": {
-  "followers": 15,
+  "followers": 16,
   "nets": {
    "facebook": 0,
    "instagram": 0,
@@ -194,9 +194,14 @@
    "tiktok": 0,
    "youtube": 0
   },
+  "profile_links_taps": 0,
+  "profile_views": 10,
+  "reach": 187,
   "site_calls": 0,
   "site_leads": 0,
   "site_sessions": 0,
-  "site_tel": 0
+  "site_tel": 0,
+  "total_interactions": 1,
+  "website_clicks": 0
  }
 }
