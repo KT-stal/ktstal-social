@@ -1,0 +1,308 @@
+{
+ "at": "2026-11-28T06:54Z",
+ "followers": 15,
+ "posts": {
+  "2026-12-01-buvaie-dvotavr": {
+   "likes": 2,
+   "comments": 0,
+   "posted": "2026-11-27T20:16",
+   "reach": 113,
+   "saves": 0,
+   "shares": 0,
+   "views": 129,
+   "total_interactions": 2,
+   "watch_ms": 3764
+  },
+  "2026-11-27-chorna-piatnytsia": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-11-27T07:01",
+   "reach": 4,
+   "saves": 0,
+   "shares": 0,
+   "views": 10,
+   "total_interactions": 0
+  },
+  "2026-12-01-metal-02": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-11-26T08:35",
+   "reach": 6,
+   "saves": 0,
+   "shares": 0,
+   "views": 29,
+   "total_interactions": 0
+  },
+  "2026-11-24-buvaie-lift": {
+   "likes": 6,
+   "comments": 0,
+   "posted": "2026-11-24T07:02",
+   "reach": 129,
+   "saves": 0,
+   "shares": 2,
+   "views": 168,
+   "total_interactions": 11,
+   "watch_ms": 5894
+  },
+  "2026-11-19-mozhna-01": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-11-21T10:57",
+   "reach": 14,
+   "saves": 0,
+   "shares": 0,
+   "views": 45,
+   "total_interactions": 0
+  },
+  "zakriplenyi-03": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-11-20T14:10",
+   "reach": 12,
+   "saves": 0,
+   "shares": 0,
+   "views": 42,
+   "total_interactions": 0
+  },
+  "2026-11-10-metal-01": {
+   "likes": 0,
+   "comments": 2,
+   "posted": "2026-11-19T17:35",
+   "reach": 14,
+   "saves": 0,
+   "shares": 0,
+   "views": 51,
+   "total_interactions": 2
+  },
+  "2026-11-09-znaiomstvo-kilometry": {
+   "likes": 2,
+   "comments": 0,
+   "posted": "2026-11-18T15:33",
+   "reach": 15,
+   "saves": 0,
+   "shares": 0,
+   "views": 59,
+   "total_interactions": 2
+  }
+ },
+ "placed": {
+  "facebook": {
+   "2026-11-24-buvaie-lift": "https://www.facebook.com/reel/1113822754992115",
+   "2026-12-01-metal-02": "https://www.facebook.com/122093315613573300/posts/122093315589573300",
+   "2026-11-27-chorna-piatnytsia": "https://www.facebook.com/122093315613573300/posts/122093683815573300",
+   "2026-12-01-buvaie-dvotavr": "https://www.facebook.com/reel/1817953076166418"
+  },
+  "threads": {
+   "2026-12-01-metal-02": "2026-11-26"
+  },
+  "tiktok": {
+   "2026-11-24-buvaie-lift": "2026-11-26"
+  },
+  "linkedin": {
+   "2026-12-01-metal-02": "2026-11-26"
+  },
+  "youtube": {}
+ },
+ "funnel": {
+  "2026-11-19": {
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 1
+   },
+   "profile_links_taps": 0,
+   "profile_views": 2,
+   "reach": 2,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 1,
+   "site_tel": 0,
+   "total_interactions": 1,
+   "website_clicks": 0
+  },
+  "2026-11-20": {
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 5,
+   "reach": 1,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "total_interactions": 0,
+   "website_clicks": 0
+  },
+  "2026-11-21": {
+   "nets": {
+    "instagram": 0,
+    "facebook": 1,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 1
+   },
+   "profile_links_taps": 0,
+   "profile_views": 3,
+   "reach": 3,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 2,
+   "site_tel": 1,
+   "total_interactions": 0,
+   "website_clicks": 0
+  },
+  "2026-11-22": {
+   "anna_leads": 0,
+   "anna_talks": 3,
+   "dialogs": 1,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 10,
+   "reach": 4,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "total_interactions": 2,
+   "website_clicks": 0
+  },
+  "2026-11-23": {
+   "anna_leads": 0,
+   "anna_talks": 1,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 4,
+   "reach": 51,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "total_interactions": 1,
+   "website_clicks": 0
+  },
+  "2026-11-24": {
+   "anna_leads": 0,
+   "anna_talks": 1,
+   "dialogs": 1,
+   "nets": {
+    "instagram": 1,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 16,
+   "reach": 66,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 1,
+   "site_tel": 0,
+   "total_interactions": 12,
+   "website_clicks": 1
+  },
+  "2026-11-25": {
+   "dialogs": 2,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 14,
+   "reach": 9,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "total_interactions": 0,
+   "website_clicks": 0
+  },
+  "2026-11-26": {
+   "anna_leads": 0,
+   "anna_talks": 1,
+   "dialogs": 1,
+   "followers": 13,
+   "nets": {
+    "instagram": 1,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   },
+   "profile_links_taps": 0,
+   "profile_views": 12,
+   "reach": 294,
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 1,
+   "site_tel": 0,
+   "total_interactions": 0,
+   "website_clicks": 0
+  },
+  "2026-11-27": {
+   "followers": 14,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 2
+   },
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 2,
+   "site_tel": 0,
+   "reach": 561,
+   "profile_views": 5,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 4
+  },
+  "2026-11-28": {
+   "followers": 15,
+   "site_sessions": 0,
+   "site_tel": 0,
+   "site_calls": 0,
+   "site_leads": 0,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 0
+   }
+  }
+ }
+}
