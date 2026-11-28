@@ -1,0 +1,1653 @@
+{
+ "2026-11-19": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "youtube | youtube.com / referral": 1
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 1,
+    "users": 1,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 1,
+   "users": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-20": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {},
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 0,
+   "users": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-21": {
+  "sessions": 1,
+  "users": 1,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "facebook | m.facebook.com / referral": 1,
+   "youtube | youtube.com / referral": 1
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 1,
+    "users": 1,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 1,
+    "users": 1,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 1,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 2,
+   "users": 2,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 1,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-22": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {},
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 0,
+   "users": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-23": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {},
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 0,
+   "users": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-24": {
+  "sessions": 1,
+  "users": 1,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "instagram | ig / social": 1
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 1,
+    "users": 1,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 1,
+   "users": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-25": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {},
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 0,
+   "users": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-26": {
+  "sessions": 1,
+  "users": 1,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "instagram | instagram / social": 1
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 1,
+    "users": 1,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 1,
+   "users": 1,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-27": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "youtube | youtube.com / referral": 2
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 2,
+    "users": 2,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 2,
+   "users": 2,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-11-28": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {},
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 0,
+   "users": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ }
+}
